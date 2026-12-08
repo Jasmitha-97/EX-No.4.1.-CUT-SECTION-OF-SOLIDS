@@ -42,6 +42,7 @@ Use the Inspect menu and select the Measure option to check the dimensions of th
 6.Finish the Sketch
 
 After completing the drawing and checking its dimensions, click on the Finish Sketch option. This closes the sketching workspace and saves the completed 2D sketch as the base for creating the 3D model.
+
 <img width="657" height="227" alt="Screenshot 2026-11-28 193330" src="https://github.com/user-attachments/assets/184d9b2b-f9f6-4596-801e-2f3f8a6f8b32" />
 
 7.Convert the Sketch into a 3D Model Using Extrude
@@ -61,8 +62,6 @@ Once the 3D model is completed, change the workspace from Design to Drawing. Sel
 
 ## OUTPUT:
 <img width="1052" height="617" alt="image" src="https://github.com/user-attachments/assets/a9ed8ba6-119c-4f86-92fa-9f7566d225ea" />
-
-<img width="991" height="708" alt="Screenshot 2026-11-16 184621" src="https://github.com/user-attachments/assets/6f337cb6-7ca7-4abe-8e27-c07fa22e117b" />
 
 ## RESULT:
 Thus, the given 2D engineering sketch was successfully designed and drafted using Autodesk Fusion sketching tools, dimensions and geometric constraints.
