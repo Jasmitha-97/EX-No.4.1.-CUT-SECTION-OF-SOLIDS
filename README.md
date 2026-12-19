@@ -62,6 +62,8 @@ Once the 3D model is completed, change the workspace from Design to Drawing. Sel
 
 ## OUTPUT:
 <img width="1052" height="617" alt="image" src="https://github.com/user-attachments/assets/a9ed8ba6-119c-4f86-92fa-9f7566d225ea" />
+<img width="731" height="541" alt="image" src="https://github.com/user-attachments/assets/906a090d-ac21-4c1c-9704-b57c37e21eb6" />
+
 
 ## RESULT:
 Thus, the given 2D engineering sketch was successfully designed and drafted using Autodesk Fusion sketching tools, dimensions and geometric constraints.
